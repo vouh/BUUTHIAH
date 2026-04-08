@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Boothiah Buys | Own It Rightly</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#af262a",
+                    "on-tertiary-fixed": "#0c2000",
+                    "on-primary-fixed": "#410004",
+                    "on-secondary-fixed": "#410004",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#fffbff",
+                    "surface-variant": "#e5e2e1",
+                    "on-secondary-container": "#70030e",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dcd9d9",
+                    "on-error": "#ffffff",
+                    "on-background": "#1c1b1b",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#900a18",
+                    "primary-container": "#d23f40",
+                    "secondary-container": "#ff716b",
+                    "primary-fixed": "#ffdad7",
+                    "inverse-primary": "#ffb3ae",
+                    "tertiary": "#36680b",
+                    "surface-container-low": "#f6f3f2",
+                    "secondary": "#ab3332",
+                    "background": "#fcf9f8",
+                    "tertiary-fixed": "#b8f389",
+                    "surface": "#fcf9f8",
+                    "surface-container": "#f0eded",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#265100",
+                    "on-surface": "#1c1b1b",
+                    "tertiary-fixed-dim": "#9dd770",
+                    "inverse-surface": "#313030",
+                    "inverse-on-surface": "#f3f0ef",
+                    "outline-variant": "#e1bebc",
+                    "error": "#ba1a1a",
+                    "outline": "#8d706e",
+                    "on-secondary-fixed-variant": "#8a1a1d",
+                    "surface-container-highest": "#e5e2e1",
+                    "secondary-fixed-dim": "#ffb3ae",
+                    "surface-tint": "#b3282c",
+                    "on-surface-variant": "#59413f",
+                    "secondary-fixed": "#ffdad7",
+                    "primary-fixed-dim": "#ffb3ae",
+                    "surface-container-high": "#eae7e7",
+                    "surface-bright": "#fcf9f8",
+                    "tertiary-container": "#4e8225",
+                    "on-tertiary-container": "#f9ffec"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ticker-scroll {
+            animation: ticker 30s linear infinite;
+        }
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fcf9f8]/80 dark:bg-stone-900/80 backdrop-blur-md border-b border-[#e1bebc]/20 shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<a class="text-xl font-bold italic text-[#af262a] dark:text-[#d23f40]" href="index.html">Boothiah Buys</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-['Inter'] font-medium text-base tracking-tight text-[#af262a] font-bold border-b-2 border-[#af262a] pb-1" href="index.html">Home</a>
+<a class="font-['Inter'] font-medium text-base tracking-tight text-[#1c1b1b] dark:text-stone-300 hover:text-[#af262a] transition-colors" href="listings.html">Listings</a>
+<a class="font-['Inter'] font-medium text-base tracking-tight text-[#1c1b1b] dark:text-stone-300 hover:text-[#af262a] transition-colors" href="#">About</a>
+<a class="font-['Inter'] font-medium text-base tracking-tight text-[#1c1b1b] dark:text-stone-300 hover:text-[#af262a] transition-colors" href="#">Blog</a>
+<a class="font-['Inter'] font-medium text-base tracking-tight text-[#1c1b1b] dark:text-stone-300 hover:text-[#af262a] transition-colors" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-150 px-6 py-2 bg-primary text-white rounded-lg font-medium">WhatsApp</button>
+<button class="md:hidden text-on-surface p-2">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+</header>
+<!-- Section 1.1: Hero -->
+<section class="min-h-screen bg-[#1A1A1A] flex flex-col justify-center relative overflow-hidden pt-20">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<h1 class="text-6xl md:text-8xl font-black text-white leading-tight mb-6 tracking-tighter">Own It Rightly.</h1>
+<h3 class="text-xl md:text-2xl text-[#888780] font-light max-w-lg mb-10 leading-relaxed italic">
+                    Verified land, property &amp; vehicles — listed by Kenya's most trusted brokerage.
+                </h3>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-4 bg-[#E24B4A] text-white rounded-lg font-bold text-lg hover:brightness-110 transition-all active:scale-95">View Listings</button>
+<button class="px-8 py-4 border-2 border-white text-white rounded-lg font-bold text-lg hover:bg-white hover:text-[#1A1A1A] transition-all active:scale-95">WhatsApp Us</button>
+</div>
+</div>
+<div class="relative z-10 flex justify-center lg:justify-end">
+<div class="w-full max-w-[460px] aspect-[460/500] bg-stone-800 rounded-xl overflow-hidden shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-500">
+<img alt="Modern luxury villa" class="w-full h-full object-cover" data-alt="Stunning modern architectural villa in Kenya with clean lines, large glass windows, and lush tropical landscaping at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp2UFzHr0BtY_8EZfDTegqeIoHVRDtI-igqy89VC6Ce2xF3EzX69VQETv8YxrC5FxEixP8svn7lj2D_Stc7VL_GPfXlI-kgI88scWdcIIQ0tmy62_PcM8QuJZTrmukhrC0TnSxGAman0ImdV7EcK6b0LAxO05KZq1WDbQVNsrQlAZBfZKtgzewIeJrMrLigKblixoWcFCsRlSZeGO7H2HE9JSGbNDkoTj4YvvK9DIvLzEKusTlczOB95w-JGfUia-MtLqDN278e7Bs"/>
+<div class="absolute top-4 right-4 px-4 py-2 bg-tertiary text-white rounded-full text-sm font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-xs" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+                        Verified Listing
+                    </div>
+</div>
+</div>
+</div>
+<!-- Ticker Ticker -->
+<div class="absolute bottom-0 left-0 w-full bg-[#1A1A1A] border-t border-white/5 py-6 overflow-hidden">
+<div class="ticker-scroll flex whitespace-nowrap gap-8">
+<span class="text-white/20 text-sm font-bold uppercase tracking-widest px-4 border border-white/10 rounded-full py-1">Land · Kiambu</span>
+<span class="text-white/20 text-sm font-bold uppercase tracking-widest px-4 border border-white/10 rounded-full py-1">SUV · Nairobi</span>
+<span class="text-white/20 text-sm font-bold uppercase tracking-widest px-4 border border-white/10 rounded-full py-1">Apartment · Kilimani</span>
+<span class="text-white/20 text-sm font-bold uppercase tracking-widest px-4 border border-white/10 rounded-full py-1">Commercial · Mombasa</span>
+<span class="text-white/20 text-sm font-bold uppercase tracking-widest px-4 border border-white/10 rounded-full py-1">Plot · Nakuru</span>
+<span class="text-white/20 text-sm font-bold uppercase tracking-widest px-4 border border-white/10 rounded-full py-1">Land · Kiambu</span>
+<span class="text-white/20 text-sm font-bold uppercase tracking-widest px-4 border border-white/10 rounded-full py-1">SUV · Nairobi</span>
+<span class="text-white/20 text-sm font-bold uppercase tracking-widest px-4 border border-white/10 rounded-full py-1">Apartment · Kilimani</span>
+</div>
+</div>
+</section>
+<!-- Section 1.2: Stats Bar -->
+<section class="bg-surface py-12">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="p-8 bg-surface-container-lowest border-l-4 border-primary">
+<div class="text-4xl font-black text-primary mb-1 tracking-tight">11-30</div>
+<div class="text-sm font-medium text-on-surface-variant uppercase tracking-widest">Active Listings</div>
+</div>
+<div class="p-8 bg-surface-container-lowest border-l-4 border-primary">
+<div class="text-4xl font-black text-primary mb-1 tracking-tight">500+</div>
+<div class="text-sm font-medium text-on-surface-variant uppercase tracking-widest">Happy Clients</div>
+</div>
+<div class="p-8 bg-surface-container-lowest border-l-4 border-primary">
+<div class="text-4xl font-black text-primary mb-1 tracking-tight">100%</div>
+<div class="text-sm font-medium text-on-surface-variant uppercase tracking-widest">Verified Assets</div>
+</div>
+<div class="p-8 bg-surface-container-lowest border-l-4 border-primary">
+<div class="text-4xl font-black text-primary mb-1 tracking-tight">24h</div>
+<div class="text-sm font-medium text-on-surface-variant uppercase tracking-widest">Response Time</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 1.3: Featured Listings -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div>
+<span class="text-primary font-bold tracking-widest uppercase text-sm">Curated Selection</span>
+<h2 class="text-4xl md:text-5xl font-black text-on-surface tracking-tighter mt-2">Featured properties</h2>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all duration-300" href="listings.html">
+                    View all listings <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+<!-- Card 1 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500">
+<div class="aspect-video relative overflow-hidden">
+<img alt="Green landscape" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Expansive green agricultural land in the Kenyan highlands with rolling hills and clear blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATtaGVTThFRfBF6Z0QhIt32jOcQIoBIevsbwN90JjV24TjgW8PB8-u203AVJem8dqEHg0dlnc9gjMrIgsRGjuEOgdWJFkTnyVLDox5H6mh-UY6aE0CNjdfBMxEOvDnwnoznP4f11YJcAdNstEaNZs5K4cVzlSrCqVC05vLt37lLSKEbj67Q7dOLGLTg0ao4IgPPdwsA9Gd5My1iJkk9QdK-xGK3OaeyI2RWxqpmv8UssMxfziq5DCrCNjb-ZU6lHF2Gi-CQZZKqElh"/>
+<div class="absolute top-4 left-4 px-3 py-1 bg-white/90 backdrop-blur text-primary text-xs font-bold rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-[10px]" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+                            VERIFIED
+                        </div>
+</div>
+<div class="p-8">
+<h4 class="text-xl font-bold text-on-surface mb-2">Prime 5-Acre Kiambu Plot</h4>
+<div class="flex items-center text-on-surface-variant text-sm mb-6 gap-1">
+<span class="material-symbols-outlined text-base text-primary" data-icon="location_on">location_on</span>
+                            Tigoni, Kiambu County
+                        </div>
+<div class="text-2xl font-black text-primary">KES 45,000,000</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500">
+<div class="aspect-video relative overflow-hidden">
+<img alt="Luxury apartment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Interior of a luxury high-rise apartment in Nairobi with floor-to-ceiling windows and premium modern furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFeVAAZbb2ed9uC9b5DhIewtAMvi66NM9ZNwdWBy7eI8qXrsrFvogDPwjICD__tJOUcid3JmPoz0qDNuu2sMQc1lNBv_R_ZCbmLNeOgmFm4iVkZhLUtfSA1U6Nu3Y3SWjXZRbhe_nD7UQC-GewQ-_vadMuJZhUftm7KUve83itVBsmIk15i1e99b-PmG1m61gOpL7zkXsyVArIjjyejzT_v9UrgX45ehA8gp2XNj4PJq_JVJ1DTq0iYgEzBi4qbE-ShXwfYUt08q69"/>
+<div class="absolute top-4 left-4 px-3 py-1 bg-white/90 backdrop-blur text-primary text-xs font-bold rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-[10px]" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+                            VERIFIED
+                        </div>
+</div>
+<div class="p-8">
+<h4 class="text-xl font-bold text-on-surface mb-2">Modern 3BR Duplex</h4>
+<div class="flex items-center text-on-surface-variant text-sm mb-6 gap-1">
+<span class="material-symbols-outlined text-base text-primary" data-icon="location_on">location_on</span>
+                            Kilimani, Nairobi
+                        </div>
+<div class="text-2xl font-black text-primary">KES 22,500,000</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500">
+<div class="aspect-video relative overflow-hidden">
+<img alt="Luxury SUV" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Deep charcoal metallic luxury SUV parked in a well-lit modern architectural driveway" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn8AUGoVcV5pgwVgCvADv4stz0HwW4iqSeQlrzNGUP5ePySwc-eKuyr0k2TITnUKbETu2LNX5gvcuKInt-2hraO7gTMB3efddSySJvGP7MIm8R7EXULu9P74jIYyVHioXe98ytzHIyBl6pDpl207DMFky_KnNn1x7UA7JxgR9T_eY1w1LDXN1pqRXOrqnp6z2VaLysTrMDFRzzwL_JRbVSu7sMpr844TMqP0tqifYmzMQebbMEVbN7i2QuWCA5pVgNThveW9Z_Pkqx"/>
+<div class="absolute top-4 left-4 px-3 py-1 bg-white/90 backdrop-blur text-primary text-xs font-bold rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-[10px]" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+                            VERIFIED
+                        </div>
+</div>
+<div class="p-8">
+<h4 class="text-xl font-bold text-on-surface mb-2">2023 Toyota Land Cruiser</h4>
+<div class="flex items-center text-on-surface-variant text-sm mb-6 gap-1">
+<span class="material-symbols-outlined text-base text-primary" data-icon="location_on">location_on</span>
+                            Mombasa Road, Nairobi
+                        </div>
+<div class="text-2xl font-black text-primary">KES 18,700,000</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 1.4: Asset Types -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-4xl font-black mb-16 tracking-tighter text-center">Explore Asset Categories</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Land -->
+<div class="p-10 bg-surface-container-low rounded-2xl flex flex-col items-center text-center group hover:bg-primary transition-colors duration-500">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-white/20">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white" data-icon="landscape">landscape</span>
+</div>
+<h3 class="text-xl font-bold mb-4 group-hover:text-white">Land</h3>
+<a class="text-primary font-bold flex items-center gap-2 group-hover:text-white" href="#">Browse <span class="material-symbols-outlined text-base" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<!-- Vehicles -->
+<div class="p-10 bg-surface-container-low rounded-2xl flex flex-col items-center text-center group hover:bg-primary transition-colors duration-500">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-white/20">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white" data-icon="directions_car">directions_car</span>
+</div>
+<h3 class="text-xl font-bold mb-4 group-hover:text-white">Motor Vehicles</h3>
+<a class="text-primary font-bold flex items-center gap-2 group-hover:text-white" href="#">Browse <span class="material-symbols-outlined text-base" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<!-- Residential -->
+<div class="p-10 bg-surface-container-low rounded-2xl flex flex-col items-center text-center group hover:bg-primary transition-colors duration-500">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-white/20">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white" data-icon="home_work">home_work</span>
+</div>
+<h3 class="text-xl font-bold mb-4 group-hover:text-white">Residential</h3>
+<a class="text-primary font-bold flex items-center gap-2 group-hover:text-white" href="#">Browse <span class="material-symbols-outlined text-base" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<!-- Commercial -->
+<div class="p-10 bg-surface-container-low rounded-2xl flex flex-col items-center text-center group hover:bg-primary transition-colors duration-500">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-white/20">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white" data-icon="business">business</span>
+</div>
+<h3 class="text-xl font-bold mb-4 group-hover:text-white">Commercial</h3>
+<a class="text-primary font-bold flex items-center gap-2 group-hover:text-white" href="#">Browse <span class="material-symbols-outlined text-base" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 1.5: How it Works -->
+<section class="py-24 bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<h2 class="text-4xl font-black mb-20 tracking-tighter">Your Journey to Ownership</h2>
+<div class="relative grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-8">
+<!-- Dashed Line Connector (Desktop) -->
+<div class="hidden md:block absolute top-12 left-[15%] right-[15%] h-[2px] border-t-2 border-dashed border-primary/30 z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-24 h-24 bg-primary text-white text-3xl font-black flex items-center justify-center rounded-full mb-8 shadow-xl">1</div>
+<h4 class="text-xl font-bold mb-4">Discover &amp; Vet</h4>
+<p class="text-on-surface-variant leading-relaxed">Browse our catalog of strictly verified assets and request detailed valuation reports.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-24 h-24 bg-primary text-white text-3xl font-black flex items-center justify-center rounded-full mb-8 shadow-xl">2</div>
+<h4 class="text-xl font-bold mb-4">Guided Inspection</h4>
+<p class="text-on-surface-variant leading-relaxed">Schedule a private viewing with our expert custodians who know the history of every listing.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-24 h-24 bg-primary text-white text-3xl font-black flex items-center justify-center rounded-full mb-8 shadow-xl">3</div>
+<h4 class="text-xl font-bold mb-4">Secure Transfer</h4>
+<p class="text-on-surface-variant leading-relaxed">We handle the legal heavy lifting, ensuring a transparent and rightful transfer of ownership.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 1.6: Testimonials -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-4xl font-black mb-16 tracking-tighter text-center italic">"Own It Rightly"</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="p-10 bg-surface-container-low rounded-xl relative">
+<span class="material-symbols-outlined text-primary/10 absolute top-4 right-8 text-7xl" data-icon="format_quote">format_quote</span>
+<p class="text-lg leading-relaxed text-on-surface italic mb-8 font-light">"Boothiah Buys changed my perspective on property hunting in Nairobi. The transparency is unlike anything I've seen in Kenya."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary/20 rounded-full"></div>
+<div>
+<div class="font-bold">Kamau W.</div>
+<div class="text-xs text-on-surface-variant uppercase font-bold tracking-widest">Real Estate Investor</div>
+</div>
+</div>
+</div>
+<div class="p-10 bg-surface-container-low rounded-xl relative">
+<span class="material-symbols-outlined text-primary/10 absolute top-4 right-8 text-7xl" data-icon="format_quote">format_quote</span>
+<p class="text-lg leading-relaxed text-on-surface italic mb-8 font-light">"I bought my first Land Cruiser through Boothiah. Every detail was as described, and the paperwork was handled professionally."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary/20 rounded-full"></div>
+<div>
+<div class="font-bold">Sarah M.</div>
+<div class="text-xs text-on-surface-variant uppercase font-bold tracking-widest">Business Owner</div>
+</div>
+</div>
+</div>
+<div class="p-10 bg-surface-container-low rounded-xl relative">
+<span class="material-symbols-outlined text-primary/10 absolute top-4 right-8 text-7xl" data-icon="format_quote">format_quote</span>
+<p class="text-lg leading-relaxed text-on-surface italic mb-8 font-light">"The verification process they use is rigorous. It gave me the confidence to invest in land without fearing legal battles."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary/20 rounded-full"></div>
+<div>
+<div class="font-bold">Dr. David O.</div>
+<div class="text-xs text-on-surface-variant uppercase font-bold tracking-widest">Diaspora Buyer</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 1.7: Social CTA -->
+<section class="py-20 bg-primary overflow-hidden relative">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-12 relative z-10">
+<div class="text-center md:text-left">
+<h2 class="text-4xl md:text-5xl font-black text-white tracking-tighter mb-4">Watch our listings on TikTok</h2>
+<p class="text-white/80 text-xl font-light italic">Follow our daily walk-arounds and asset inspections.</p>
+</div>
+<button class="px-10 py-5 bg-white text-primary rounded-full font-black text-lg shadow-2xl flex items-center gap-3 hover:scale-105 transition-all">
+                Follow on TikTok
+                <span class="material-symbols-outlined" data-icon="videocam">videocam</span>
+</button>
+</div>
+<div class="absolute top-0 right-0 w-1/3 h-full bg-white/5 skew-x-12"></div>
+</section>
+<!-- Section 1.8: Submit CTA -->
+<section class="py-24 bg-[#1A1A1A] text-center">
+<div class="max-w-3xl mx-auto px-6">
+<h2 class="text-4xl md:text-6xl font-black text-white tracking-tighter mb-8 leading-tight">Have a property to sell?</h2>
+<p class="text-[#888780] text-xl mb-12 font-light">Join the most trusted brokerage network in Kenya. We list assets that meet our strict verification standards.</p>
+<button class="px-12 py-6 bg-primary text-white rounded-lg font-black text-xl hover:brightness-110 active:scale-95 transition-all">
+                Submit Your Property
+            </button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full border-t border-[#e1bebc]/20 bg-[#fcf9f8] dark:bg-stone-950">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-8 py-12 max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-lg font-bold italic text-[#af262a] mb-6">Boothiah Buys</div>
+<p class="font-['Inter'] text-sm leading-relaxed text-[#1c1b1b] dark:text-stone-400">
+                    The Digital Custodian of Kenyan assets. We ensure you own it rightly.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-[#af262a] font-bold uppercase text-xs tracking-widest">Resources</h5>
+<a class="font-['Inter'] text-sm leading-relaxed text-[#1c1b1b] dark:text-stone-400 hover:text-[#af262a] dark:hover:text-white transition-colors" href="#">Investment Guide</a>
+<a class="font-['Inter'] text-sm leading-relaxed text-[#1c1b1b] dark:text-stone-400 hover:text-[#af262a] dark:hover:text-white transition-colors" href="#">Agent Portal</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-[#af262a] font-bold uppercase text-xs tracking-widest">Legal</h5>
+<a class="font-['Inter'] text-sm leading-relaxed text-[#1c1b1b] dark:text-stone-400 hover:text-[#af262a] dark:hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="font-['Inter'] text-sm leading-relaxed text-[#1c1b1b] dark:text-stone-400 hover:text-[#af262a] dark:hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-[#af262a] font-bold uppercase text-xs tracking-widest">Connect</h5>
+<p class="font-['Inter'] text-sm leading-relaxed text-[#1c1b1b] dark:text-stone-400">Nairobi, Kenya</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="language">language</span>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-6 border-t border-primary/5 text-center font-['Inter'] text-sm text-[#1c1b1b] dark:text-stone-400">
+            © 2024 Boothiah Buys. Own It Rightly.
+        </div>
+</footer>
+</body></html>

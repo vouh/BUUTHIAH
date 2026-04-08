@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard | Boothiah Buys</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#af262a",
+                        "on-tertiary-fixed": "#0c2000",
+                        "on-primary-fixed": "#410004",
+                        "on-secondary-fixed": "#410004",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#fffbff",
+                        "surface-variant": "#e5e2e1",
+                        "on-secondary-container": "#70030e",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dcd9d9",
+                        "on-error": "#ffffff",
+                        "on-background": "#1c1b1b",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#900a18",
+                        "primary-container": "#d23f40",
+                        "secondary-container": "#ff716b",
+                        "primary-fixed": "#ffdad7",
+                        "inverse-primary": "#ffb3ae",
+                        "tertiary": "#36680b",
+                        "surface-container-low": "#f6f3f2",
+                        "secondary": "#ab3332",
+                        "background": "#fcf9f8",
+                        "tertiary-fixed": "#b8f389",
+                        "surface": "#fcf9f8",
+                        "surface-container": "#f0eded",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#265100",
+                        "on-surface": "#1c1b1b",
+                        "tertiary-fixed-dim": "#9dd770",
+                        "inverse-surface": "#313030",
+                        "inverse-on-surface": "#f3f0ef",
+                        "outline-variant": "#e1bebc",
+                        "error": "#ba1a1a",
+                        "outline": "#8d706e",
+                        "on-secondary-fixed-variant": "#8a1a1d",
+                        "surface-container-highest": "#e5e2e1",
+                        "secondary-fixed-dim": "#ffb3ae",
+                        "surface-tint": "#b3282c",
+                        "on-surface-variant": "#59413f",
+                        "secondary-fixed": "#ffdad7",
+                        "primary-fixed-dim": "#ffb3ae",
+                        "surface-container-high": "#eae7e7",
+                        "surface-bright": "#fcf9f8",
+                        "tertiary-container": "#4e8225",
+                        "on-tertiary-container": "#f9ffec"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface flex min-h-screen">
+<!-- Sidebar Navigation -->
+<aside class="w-72 bg-surface-container-lowest border-r border-outline-variant/20 flex flex-col fixed h-full z-40">
+<div class="px-8 py-10">
+<h1 class="text-xl font-bold italic text-primary">Boothiah Buys</h1>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant/60 mt-1">Admin Control Plane</p>
+</div>
+<nav class="flex-1 px-4 space-y-2">
+<!-- Active State Navigation -->
+<a class="flex items-center gap-3 px-4 py-3 bg-primary text-on-primary rounded-lg font-medium transition-all" href="admin-dashboard.html">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-low rounded-lg transition-all group" href="listings.html">
+<span class="material-symbols-outlined group-hover:text-primary" data-icon="list_alt">list_alt</span>
+<span>Listings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-low rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary" data-icon="article">article</span>
+<span>Blog Posts</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-low rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary" data-icon="maps_home_work">maps_home_work</span>
+<span>Property Submissions</span>
+</a>
+<div class="pt-8 pb-2 px-4">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant/40">System</span>
+</div>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-low rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary" data-icon="settings">settings</span>
+<span>Site Settings</span>
+</a>
+</nav>
+<div class="p-4 border-t border-outline-variant/10">
+<div class="flex items-center gap-3 px-4 py-4 bg-surface-container rounded-xl">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-bold">
+                    AD
+                </div>
+<div class="flex-1 overflow-hidden">
+<p class="text-sm font-bold truncate">Admin User</p>
+<p class="text-xs text-on-surface-variant truncate">Super Administrator</p>
+</div>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary" data-icon="logout">logout</button>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 ml-72 overflow-y-auto">
+<!-- Header -->
+<header class="h-20 bg-surface/80 backdrop-blur-md border-b border-outline-variant/10 flex items-center justify-between px-10 sticky top-0 z-30">
+<h2 class="text-xl font-bold tracking-tight text-on-surface">Dashboard Overview</h2>
+<div class="flex items-center gap-6">
+<div class="relative group">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="notifications">notifications</button>
+<span class="absolute -top-1 -right-1 w-2 h-2 bg-primary rounded-full border-2 border-surface"></span>
+</div>
+<div class="h-8 w-[1px] bg-outline-variant/30"></div>
+<div class="flex items-center gap-3">
+<span class="text-sm font-medium italic text-on-surface-variant">"Own It Rightly"</span>
+</div>
+</div>
+</header>
+<!-- Content Body -->
+<div class="p-10 max-w-7xl mx-auto space-y-10">
+<!-- Metric Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Active Listings -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border-b-4 border-primary/10 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-primary/5 rounded-lg text-primary">
+<span class="material-symbols-outlined" data-icon="real_estate_agent">real_estate_agent</span>
+</div>
+<span class="text-xs font-bold text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" data-icon="trending_up">trending_up</span> 12%
+                        </span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium">Active Listings</p>
+<h3 class="text-3xl font-extrabold text-primary mt-1">142</h3>
+</div>
+<!-- Sold Assets -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border-b-4 border-primary/10 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-primary/5 rounded-lg text-primary">
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+</div>
+<span class="text-xs font-bold text-on-surface-variant/40">Total</span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium">Sold Assets</p>
+<h3 class="text-3xl font-extrabold text-primary mt-1">89</h3>
+</div>
+<!-- Blog Posts -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border-b-4 border-primary/10 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-primary/5 rounded-lg text-primary">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+</div>
+<span class="text-xs font-bold text-on-surface-variant/40">Published</span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium">Blog Posts</p>
+<h3 class="text-3xl font-extrabold text-primary mt-1">24</h3>
+</div>
+<!-- Pending Submissions -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border-b-4 border-primary/10 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-primary/5 rounded-lg text-primary">
+<span class="material-symbols-outlined" data-icon="pending_actions">pending_actions</span>
+</div>
+<span class="text-xs font-bold text-error flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" data-icon="priority_high">priority_high</span> Urgent
+                        </span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium">Pending Submissions</p>
+<h3 class="text-3xl font-extrabold text-primary mt-1">07</h3>
+</div>
+</section>
+<!-- Recent Submissions Table -->
+<section class="bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/10 overflow-hidden">
+<div class="px-8 py-6 border-b border-outline-variant/10 flex items-center justify-between">
+<div>
+<h3 class="text-lg font-bold">Recent Submissions</h3>
+<p class="text-sm text-on-surface-variant">Manage incoming property verification requests</p>
+</div>
+<button class="bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-semibold py-2 px-4 rounded-lg text-sm transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="filter_list">filter_list</span>
+                        Filter View
+                    </button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low/50">
+<th class="px-8 py-4 text-xs font-bold uppercase tracking-widest text-on-surface-variant/60">Property Title</th>
+<th class="px-8 py-4 text-xs font-bold uppercase tracking-widest text-on-surface-variant/60">Type</th>
+<th class="px-8 py-4 text-xs font-bold uppercase tracking-widest text-on-surface-variant/60">Status</th>
+<th class="px-8 py-4 text-xs font-bold uppercase tracking-widest text-on-surface-variant/60">Date Submitted</th>
+<th class="px-8 py-4 text-xs font-bold uppercase tracking-widest text-on-surface-variant/60 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<!-- Table Row 1 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded bg-surface-container overflow-hidden">
+<img alt="Land property" class="w-full h-full object-cover" data-alt="high-altitude aerial view of green fertile agricultural land in Kenya under a clear blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLl2UJpE5xFBazihNT1Zx0zuCdo-2zy5VRMQ980MvT37YAhXSxNUZohqx9oDyTDrQNxTtuYvCecMuP1Jq7jk68OqvAiJV2lDtuNsub1Pe4sDWM7TQaABxoj9isrsH7AeRAJVxF4dERjZFjip81cAw75Z7h1bYVKS4M-JfQzG5OqigkOGTe3l75RUVflLW6g5oKjPmmLKpJXaBDus5RVQiEya9Oix8ORAeQfDP5qx8NvY5dWPQugdnV4f6u5elS_JhfrVaEPF1THnFh"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Makueni 5-Acre Parcel</p>
+<p class="text-xs text-on-surface-variant">Submitted by: John Kamau</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="text-sm font-medium px-3 py-1 bg-surface-container rounded-full">Agricultural Land</span>
+</td>
+<td class="px-8 py-5">
+<span class="flex items-center gap-1.5 text-xs font-bold uppercase text-primary bg-[#FCEBEB] px-3 py-1 rounded-full w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Pending
+                                    </span>
+</td>
+<td class="px-8 py-5">
+<p class="text-sm text-on-surface-variant">Oct 24, 2023</p>
+</td>
+<td class="px-8 py-5 text-right">
+<div class="flex items-center justify-end gap-2">
+<button class="p-2 hover:bg-tertiary/10 text-tertiary rounded-lg transition-colors material-symbols-outlined" data-icon="check">check</button>
+<button class="p-2 hover:bg-error/10 text-error rounded-lg transition-colors material-symbols-outlined" data-icon="close">close</button>
+<button class="p-2 hover:bg-surface-container-highest text-on-surface-variant rounded-lg transition-colors material-symbols-outlined" data-icon="visibility">visibility</button>
+</div>
+</td>
+</tr>
+<!-- Table Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded bg-surface-container overflow-hidden">
+<img alt="Villa property" class="w-full h-full object-cover" data-alt="modern luxury villa exterior with clean architectural lines and warm interior lighting during twilight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaKLmdUxI1e22-xyBjLdsazgFNK79h2bWAVObnpKKQ71dn1iR4GzUPsikuXBPtP4EQSrRt0HENuq5CC0PZMFm4KstRiR6oRpy8r3wQCbXdXUSmhgkwC7rhliA7uNP7S-Uy14aHmTZ4oj2Neh9QFI2DrNCCjx9mWdgf-1nKCu07y5ABN4eFXSE8UseUuc6NAq0rb2UfcSRFD5bAwrxqj0MNM_TF9d5rO4RBwmK5mRVJsp0WPbfHfGyUWIhUjQSTWNY6GJ7aIbXGTQiP"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Karen Suburban Villa</p>
+<p class="text-xs text-on-surface-variant">Submitted by: Sarah W.</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="text-sm font-medium px-3 py-1 bg-surface-container rounded-full">Residential</span>
+</td>
+<td class="px-8 py-5">
+<span class="flex items-center gap-1.5 text-xs font-bold uppercase text-tertiary bg-tertiary/10 px-3 py-1 rounded-full w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Reviewing
+                                    </span>
+</td>
+<td class="px-8 py-5">
+<p class="text-sm text-on-surface-variant">Oct 23, 2023</p>
+</td>
+<td class="px-8 py-5 text-right">
+<div class="flex items-center justify-end gap-2">
+<button class="p-2 hover:bg-tertiary/10 text-tertiary rounded-lg transition-colors material-symbols-outlined" data-icon="check">check</button>
+<button class="p-2 hover:bg-error/10 text-error rounded-lg transition-colors material-symbols-outlined" data-icon="close">close</button>
+<button class="p-2 hover:bg-surface-container-highest text-on-surface-variant rounded-lg transition-colors material-symbols-outlined" data-icon="visibility">visibility</button>
+</div>
+</td>
+</tr>
+<!-- Table Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded bg-surface-container overflow-hidden">
+<img alt="Townhouse" class="w-full h-full object-cover" data-alt="architectural rendering of modern townhouses with large glass windows and elegant stone facade" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALQ8woPJJN4uVld0fnLl89vmKqSEPOIe7xvAPpuyMKKXpXP1TwlVlYeKPsDfs1CbV3IpZl5_FjW-Gmzn0VsMlznl2wIVxsUc3lpbzoVXzrDK8aBfZLOByq-mmyWbipmP6gcrRs4ZozDu-2eL3HBWQ408Oj5HoW_WKlgsV7Yu7VzGhjFfVQ7IPLDZIucwWb8gQTj7RkCsOaDyIbkBFBLBJVEc1cIjbXkg0tdLYKN94dLsGRTjQl3Kssx-7SOk-WmoH0mEXuG8eHmCHt"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Lavington Townhouse</p>
+<p class="text-xs text-on-surface-variant">Submitted by: Mike Mutua</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="text-sm font-medium px-3 py-1 bg-surface-container rounded-full">Residential</span>
+</td>
+<td class="px-8 py-5">
+<span class="flex items-center gap-1.5 text-xs font-bold uppercase text-primary bg-[#FCEBEB] px-3 py-1 rounded-full w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Pending
+                                    </span>
+</td>
+<td class="px-8 py-5">
+<p class="text-sm text-on-surface-variant">Oct 22, 2023</p>
+</td>
+<td class="px-8 py-5 text-right">
+<div class="flex items-center justify-end gap-2">
+<button class="p-2 hover:bg-tertiary/10 text-tertiary rounded-lg transition-colors material-symbols-outlined" data-icon="check">check</button>
+<button class="p-2 hover:bg-error/10 text-error rounded-lg transition-colors material-symbols-outlined" data-icon="close">close</button>
+<button class="p-2 hover:bg-surface-container-highest text-on-surface-variant rounded-lg transition-colors material-symbols-outlined" data-icon="visibility">visibility</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-8 py-4 bg-surface-container-low/30 border-t border-outline-variant/10 flex items-center justify-between">
+<p class="text-xs text-on-surface-variant">Showing 3 of 7 pending submissions</p>
+<div class="flex gap-2">
+<button class="p-1 hover:bg-surface-container rounded border border-outline-variant/20 disabled:opacity-30" disabled="">
+<span class="material-symbols-outlined text-sm" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="p-1 hover:bg-surface-container rounded border border-outline-variant/20">
+<span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Bottom Editorial Footer -->
+<footer class="pt-20 pb-10 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center opacity-60">
+<div class="text-sm">
+<span class="font-bold italic text-primary">Boothiah Buys.</span>
+<span class="ml-2 font-medium">Own It Rightly.</span>
+</div>
+<div class="flex gap-8 mt-4 md:mt-0 text-[10px] font-bold uppercase tracking-widest">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors" href="#">Agent Portal</a>
+<span>© 2024</span>
+</div>
+</footer>
+</div>
+</main>
+</body></html>
